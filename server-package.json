@@ -1,0 +1,16 @@
+{
+  "name": "vue-socket-server",
+  "version": "1.0.0",
+  "description": "Example server for Vue Socket Axios Starter",
+  "main": "server-example.js",
+  "scripts": {
+    "start": "node server-example.js",
+    "dev": "node server-example.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.4",
+    "cors": "^2.8.5"
+  }
+}
+
